@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant Menu</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        .category{
+            margin: 20px;
+            font-size: 25px;
+            color: darkgreen;
+        }
+
+        .item{
+            width: 250px;
+            background-color: white;
+            padding: 15px;
+            margin: 15px;
+            display: inline-block;
+            border-radius: 10px;
+        }
+
+        img{
+            width: 100%;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        button{
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        #msg{
+            color: green;
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Restaurant Menu</h1>
+
+    <div class="category">
+        Pizza
+    </div>
+
+    <div class="item">
+
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+        <h2>Cheese Pizza</h2>
+
+        <p>Price: ₹200</p>
+
+        <button onclick="cart()">Add to Cart</button>
+
+    </div>
+
+    <div class="category">
+        Burger
+    </div>
+
+    <div class="item">
+
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+
+        <h2>Chicken Burger</h2>
+
+        <p>Price: ₹150</p>
+
+        <button onclick="cart()">Add to Cart</button>
+
+    </div>
+
+    <div class="category">
+        Drinks
+    </div>
+
+    <div class="item">
+
+        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e">
+
+        <h2>Cold Drink</h2>
+
+        <p>Price: ₹80</p>
+
+        <button onclick="cart()">Add to Cart</button>
+
+    </div>
+
+    <p id="msg"></p>
+
+    <script>
+
+        function cart()
+        {
+            document.getElementById("msg").innerHTML =
+            "Add to Cart Successful";
+        }
+
+    </script>
+
+</body>
+</html>

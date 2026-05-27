@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup Flow</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .signup-box{
+            width: 300px;
+            margin: 100px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        input{
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button{
+            width: 95%;
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        h2{
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="signup-box">
+
+        <h2>Signup</h2>
+
+        <input type="text" placeholder="Enter Name" id="name">
+
+        <input type="email" placeholder="Enter Email" id="email">
+
+        <input type="password" placeholder="Enter Password" id="password">
+
+        <button onclick="signup()">Create Account</button>
+
+        <p id="msg"></p>
+
+    </div>
+
+    <script>
+
+        function signup(){
+
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+            var password = document.getElementById("password").value;
+
+            if(name=="" || email=="" || password=="")
+            {
+                document.getElementById("msg").innerHTML="Please fill all fields";
+            }
+            else
+            {
+                document.getElementById("msg").innerHTML="Signup Successful";
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
